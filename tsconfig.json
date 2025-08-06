@@ -6,7 +6,7 @@
 
     "module": "commonjs",
     "target": "ES2020",
-    "types": ["jest"],
+    "types": ["jest", "node"],
 
     "sourceMap": true,
     "declaration": true,
